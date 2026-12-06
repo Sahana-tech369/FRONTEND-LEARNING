@@ -5,7 +5,7 @@ My practice programs and projects in web development.
 ## Technologies
 - HTML
 - CSS
-- JavaScript (Coming Soon)
+- JavaScript
 
 ## Programs
 - Class Timetable
