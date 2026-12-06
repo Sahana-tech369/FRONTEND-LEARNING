@@ -6,9 +6,4 @@ My practice programs and projects in web development.
 - HTML
 - CSS
 - JavaScript
-
-## Programs
-- Class Timetable
-- HTML & CSS Selectors
-
 Learning and building new projects step by step!
